@@ -1,0 +1,5 @@
+rest:
+  ssl: true
+  host: lakasa.dmmmsu.edu.ph
+  port: 8080
+  nameSpace: /server
